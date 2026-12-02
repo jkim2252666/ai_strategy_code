@@ -18,7 +18,7 @@ for (nm in c(
   "https://www.kaggle.com/datasets/marikastewart/employee-turnover",
   "https://www.kaggle.com/datasets/rahelederakhshande/marketing-ab",
   "https://www.kaggle.com/datasets/shashankshukla123123/marketing-campaign",
-  "https://www.kaggle.com/datasets/pereprosov/retail-store-performance",
+  "https://www.kaggle.com/datasets/ashish378/retail-sales-performance-analysis",
   "https://www.kaggle.com/datasets/matinmahmoudi/sales-and-satisfaction",
   "https://www.kaggle.com/datasets/thedevastator/tripadvisor-hotel-reviews",
   "https://www.kaggle.com/datasets/morveth/turkish-students-2025-yks-dataset-tyt-and-ayt",
@@ -29,10 +29,10 @@ for (nm in c(
 
 # ===== 1. Kaggle API 인증 정보 =====
 
-kaggle_username <- Sys.getenv("jkim2252666")
-kaggle_key      <- Sys.getenv("KGAT_810bfc38663333b0b79d377543db3042")
+kaggle_username <- Sys.getenv("여기에 캐글ID 붙여넣기")
+kaggle_key      <- Sys.getenv("여기에 캐글API KEY 붙여넣기")
 
-if (kaggle_username == "jkim2252666" || kaggle_key == "KGAT_810bfc38663333b0b79d377543db3042") {
+if (kaggle_username == "여기에 캐글ID 붙여넣기" || kaggle_key == "여기에 캐글API KEY 붙여넣기") {
   stop(
     "Kaggle API 인증 정보가 없습니다.\n",
     "1) https://www.kaggle.com/settings 에서 API 토큰을 발급받으세요."
@@ -107,8 +107,8 @@ datasets <- list(
   list(name = "Marketing Campaign",
        slug = "shashankshukla123123/marketing-campaign",
        license = "CC0 Public Domain"),
-  list(name = "Retail Store Performance",
-       slug = "pereprosov/retail-store-performance",
+  list(name = "Retail Sales Performance Analysis",
+       slug = "ashish378/retail-sales-performance-analysis",
        license = "Apache 2.0"),
   list(name = "Sales and Satisfaction",
        slug = "matinmahmoudi/sales-and-satisfaction",
