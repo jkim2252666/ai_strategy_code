@@ -47,14 +47,24 @@
   .num { color: var(--accent); font-weight: 700; font-size: 1.1rem; min-width: 2ch; }
   .item h2, .item-link h2 { font-size: 1.1rem; margin: 0 0 4px; }
   .item p, .item-link p { margin: 0; color: var(--muted); }
-  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+  footer {
+    margin-top: 64px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+  footer .name { color: var(--ink); font-weight: 600; }
+  footer .course { margin-top: 14px; }
 </style>
 </head>
 <body>
 <main>
   <p class="kicker">Strategy · Marketing · AI Data Science</p>
   <h1>Welcome to Strategy, Marketing, and AI Data Science</h1>
-  <p class="lead">We discussed topics from biased decision-making to data-driven strategy.</p>
+  <p class="lead">We follow one thread, from biased decision-making to data-driven strategy.</p>
 
   <ol class="list">
     <li class="item">
@@ -82,7 +92,7 @@
       <span class="num">04</span>
       <div>
         <h2>Shaping Strategy</h2>
-        <p>Explore approaches to building favorable environmental structures.</p>
+        <p>Explore approaches to building lasting capabilities and assets.</p>
       </div>
     </li>
     <li class="item">
@@ -103,20 +113,12 @@
     </li>
   </ol>
 
-  <footer>Strategy, Marketing, and AI Data Science · class_adams</footer>
-
-
-<footer>
-
-<strong>Jaemin Kim</strong><br>
-
-Department of Management<br>
-
-Oakland University<br><br>
-
-Data Analytics for Marketing & Business Strategy
-
-</footer>
+  <footer>
+    <div class="name">Jaemin Kim</div>
+    <div>Department of Management</div>
+    <div>Oakland University</div>
+    <div class="course">Data Analytics for Marketing &amp; Business Strategy</div>
+  </footer>
 </main>
 </body>
 </html>
